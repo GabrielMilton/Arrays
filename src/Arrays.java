@@ -1,0 +1,51 @@
+public class Arrays {
+
+    public int[] Nums;
+
+    public static void main(String[] args) {
+        System.out.println("Welcome to awesome Arrays");
+
+        new Arrays();
+    }
+    public Arrays (){
+        Nums = new int[10];
+        Nums[9] = 11;
+        Nums[8] = 21;
+        Nums[7] = 56;
+        Nums[6] = 69;
+        Nums[5] = (int)(Math.random()*100);
+        Nums[3] = 42;
+        Nums[2] = 76;
+        Nums[1] = 80;
+        Nums[0] = 0;
+        for(int c = 0; c<Nums.length; c = c +1){
+            Nums[c] = (int)(Math.random()*100)+1;
+        }
+
+        //todo: use a for loop to fill the arry with random number [1,100]
+        //todo: add nunbers to all buckets in labes 0-8
+        //todo: make a method called sumArray that ads all the numbers in num together
+        //hint: use a for loop
+        //System.out.println(Nums[5]);
+        displayArray();
+        sumArray();
+    }
+
+    //make a method called displayArray that prints all of the numbers in the Array
+    //only use one sout
+
+    public void displayArray(){
+        for(int x=0; x<Nums.length; x=x+1){
+            System.out.println(Nums[x]);
+        }
+    }
+
+    public void sumArray(){
+        int total = 0;
+            for (int z=0; z<Nums.length; z=z+1){
+               total = total + Nums[z];
+            }
+        System.out.println(total);
+        }
+    }
+
