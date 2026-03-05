@@ -29,6 +29,9 @@ public class Arrays {
         //System.out.println(Nums[5]);
         displayArray();
         sumArray();
+        averageNum();
+        maxNum();
+        minNum();
     }
 
     //make a method called displayArray that prints all of the numbers in the Array
@@ -47,5 +50,19 @@ public class Arrays {
             }
         System.out.println(total);
         }
+
+        public void averageNum(){
+            System.out.println(java.util.Arrays.stream(Nums).average());
+
+        }
+
+    public void maxNum(){
+        System.out.println(java.util.Arrays.stream(Nums).max());
+
     }
+    public void minNum(){
+        System.out.println(java.util.Arrays.stream(Nums).min());
+    }
+    }
+
 
