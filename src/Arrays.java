@@ -1,6 +1,7 @@
 public class Arrays {
 
     public int[] Nums;
+    public Astronout[] astros;
 
     public static void main(String[] args) {
         System.out.println("Welcome to awesome Arrays");
@@ -9,6 +10,8 @@ public class Arrays {
     }
     public Arrays (){
         Nums = new int[10];
+
+        astros = new Astronout[7];
         Nums[9] = 11;
         Nums[8] = 21;
         Nums[7] = 56;
@@ -27,11 +30,18 @@ public class Arrays {
         //todo: make a method called sumArray that ads all the numbers in num together
         //hint: use a for loop
         //System.out.println(Nums[5]);
+        Astronout A1 = new Astronout();
         displayArray();
         sumArray();
         averageNum();
         maxNum();
         minNum();
+        A1.Printinfo();
+        A1.eyes = 3;
+        astros[4] = new Astronout();
+        astros[4].eyes = 3;
+        astros[4].name = "Gerald";
+        astros[4].Printinfo();
     }
 
     //make a method called displayArray that prints all of the numbers in the Array
@@ -63,6 +73,9 @@ public class Arrays {
     public void minNum(){
         System.out.println(java.util.Arrays.stream(Nums).min());
     }
+
+
+
     }
 
 
