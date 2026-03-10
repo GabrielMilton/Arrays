@@ -42,6 +42,32 @@ public class Arrays {
         astros[4].eyes = 3;
         astros[4].name = "Gerald";
         astros[4].Printinfo();
+        astros[1] = new Astronout();
+        astros[1].eyes= 5;
+        astros[1].name = "Jack";
+        astros[1].Printinfo();
+        astros[2] = new Astronout();
+        astros[2].eyes= 5;
+        astros[2].name = "Tyr";
+        astros[2].Printinfo();
+        astros[3] = new Astronout();
+        astros[3].eyes= 531;
+        astros[3].name = "Macbeth";
+        astros[3].Printinfo();
+        astros[1] = new Astronout();
+        astros[1].eyes= 5;
+        astros[1].name = "Jack";
+        astros[1].Printinfo();
+        astros[5] = new Astronout();
+        astros[5].eyes= 305;
+        astros[5].name = "NUNEZ";
+        astros[5].Printinfo();
+        astros[6] = new Astronout();
+        astros[6].eyes= 23;
+        astros[6].name = "SELAS";
+        astros[6].Printinfo();
+
+
     }
 
     //make a method called displayArray that prints all of the numbers in the Array
